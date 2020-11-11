@@ -1,0 +1,1 @@
+O plano do projeto está disponível como um arquivo latex.
