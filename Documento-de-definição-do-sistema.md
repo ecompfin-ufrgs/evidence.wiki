@@ -63,4 +63,5 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
+## 1.2 Diagramas de casos de uso
 
