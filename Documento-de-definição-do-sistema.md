@@ -8,6 +8,7 @@ Os usuários que são foco inicial do e-Vidence são investidores pessoas físic
 ## 1. Atores
 
 Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sistema, o e-Vidence será focado em atender às necessidades de um investidor.  Os atores do sistema serão, portanto:
+
 * o investidor, e
 * o sistema Nelógica.
 
@@ -26,6 +27,7 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 **Interessados:** investidor.
 
 **Pré-condições:** a conexão com a Internet deverá estar operacional
+
 **Pós-condições:** a previsão do retorno da ação escolhida é mostrada na tela.
 
 **Fluxo normal:**
@@ -64,7 +66,4 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-
-
-#### 1.1.3 Caso de uso "Consultar volatilidade de ação"
 
