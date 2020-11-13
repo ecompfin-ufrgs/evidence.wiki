@@ -3,16 +3,14 @@ Trata-se de um sistema de produção de informações econômicas onde dados sã
 Os usuários que são foco inicial do e-Vidence são investidores pessoas físicas e jurídicas, operadores do mercado financeiro e gestores públicos responsáveis pela elaboração de orçamentos.  No entanto, inicialmente, a definição do sistema se dará por meio do modelo de casos de uso de investidores pessoas física, onde um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).  O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas.  Esta é a tarefa realizada a seguir.
 # Modelo de casos de uso
 
-## 1. Atores
-
 Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sistema, o e-Vidence será focado em atender às necessidades de um investidor.  Os atores do sistema serão, portanto:
 
 * o investidor, e
 * o sistema Nelógica.
 
-### 1.1. Descrição dos casos de uso do investidor
+## 1. Descrição dos casos de uso do investidor
 
-#### 1.1.1. Caso de uso "Consultar Retorno Esperado de Ação"
+### 1.1. Caso de uso "Consultar Retorno Esperado de Ação"
 
 **Identificação:** consultar retorno esperado de ação.
 
@@ -38,7 +36,7 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-#### 1.1.2. Caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
+### 1.2 Caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
 
 **Identificação:** consultar o parâmetro beta de Sharpe (1964).
 
@@ -64,5 +62,5 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-### 1.2 Diagramas de casos de uso
+## 2 Diagramas de casos de uso
 
