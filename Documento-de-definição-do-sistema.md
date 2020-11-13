@@ -1,14 +1,14 @@
 Trata-se de um sistema de produção de informações econômicas onde dados são coletados automaticamente de fontes públicas e privadas e manipulados por meio de modelos estatísticos e econômicos para produzir estimativas de parâmetros e previsões de variáveis em tempo real.  Trata-se, pois de um sistema passivo de apoio à decisão baseado em dados e modelos.
 
 Os usuários que são foco inicial do e-Vidence são investidores pessoas físicas e jurídicas, operadores do mercado financeiro e gestores públicos responsáveis pela elaboração de orçamentos.  No entanto, inicialmente, a definição do sistema se dará por meio do modelo de casos de uso de investidores pessoas física, onde um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).  O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas.  Esta é a tarefa realizada a seguir.
-# Modelo de casos de uso
+# Modelos de casos de uso
 
 Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sistema, o e-Vidence será focado em atender às necessidades de um investidor.  Os atores do sistema serão, portanto:
 
 * o investidor, e
 * o sistema Nelógica.
 
-## 1. Descrição dos casos de uso do investidor
+## 1. Modelo de casos de uso do investidor
 
 ### 1.1. Caso de uso "Consultar Retorno Esperado de Ação"
 
@@ -64,3 +64,4 @@ Como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sis
 
 ## 2 Diagramas de casos de uso
 
+![DiagramaCasoUsoConsultarRetornoEsperadoAcao](https://chasquebox.ufrgs.br/public/1307f7)
