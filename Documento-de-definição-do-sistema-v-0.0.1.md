@@ -119,9 +119,9 @@ o modelo de casos de uso de investidores pessoas física, onde um caso de uso é
 
 # Referências
 
-BEZERRA, Eduardo.  Pincípios de Análise e Projeto de sistema com UML, 3a. ed. Rio de Janeiro: Elsevier Editora, 2015.
+BEZERRA, Eduardo (2015).  Pincípios de Análise e Projeto de sistema com UML, 3a. ed. Rio de Janeiro: Elsevier Editora.
 
-SHARPE, William F. Capital Asset Prices: a theory of market equilibrium under conditions of risk. The Journal of Finance, 19: 425-442. 
+SHARPE, William F (1964). Capital Asset Prices: a theory of market equilibrium under conditions of risk. The Journal of Finance, 19: 425-442. 
 Disponível em [link](https://doi.org/10.1111/j.1540-6261.1964.tb02865.x)
 
-SOMMERVILLE, Ian. Engenharia de Software, 9a. ed..  São Paulo: Pearson Prentice-Hall, 2011.
+SOMMERVILLE, Ian (2011). Engenharia de Software, 9a. ed..  São Paulo: Pearson Prentice-Hall.
