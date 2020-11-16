@@ -151,7 +151,38 @@ Os atores do sistema serão, portanto:
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-### 3.3 Diagrama de casos de uso
+
+### 3.3. Caso de uso "Enviar dados"
+
+
+
+**Identificação:** enviar dados.
+
+**Escopo:** dispositivo ligado a web.
+
+**Descrição do propósito:** Este caso de uso permite que a fonte de dados envie dados de ações negociadas na B3 ao e-Vidence para serem processados.
+
+**Ator primário:** Fonte de dados.
+
+**Interessados:** investidor e Fonte de dados.
+
+**Pré-condições:** a conexão com a Internet deverá estar operacional.
+
+**Pós-condições:** a base de dados da e-vidence fica carregada.
+
+**Fluxo normal:**
+
+A partir de conexão web o e-Vidence recebe dados de uma fonte de dados Nelógica.
+
+
+**Fluxo alternativo:**
+
+1. Caso a fonte de dados não envie os dados, o e-Vidence deve parar de processar sem provocar queda do sistema.
+
+
+
+
+### 3.4 Diagrama de casos de uso
 
 A seguir apresentamos o diagrama dos casos de uso apresentados
 
