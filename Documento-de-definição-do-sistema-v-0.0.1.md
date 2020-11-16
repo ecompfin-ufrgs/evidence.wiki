@@ -152,7 +152,7 @@ Os atores do sistema serão, portanto:
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
 
-### 3.3. Caso de uso "Enviar dados"
+## 3.3. Caso de uso "Enviar dados"
 
 
 
@@ -182,7 +182,7 @@ A partir de conexão web o e-Vidence recebe dados de uma fonte de dados Nelógic
 
 
 
-### 3.4 Diagrama de casos de uso
+## 3.4 Diagrama de casos de uso
 
 A seguir apresentamos o diagrama dos casos de uso apresentados
 
