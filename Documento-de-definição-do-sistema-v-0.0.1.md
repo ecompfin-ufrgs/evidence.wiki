@@ -7,7 +7,7 @@ Os usuários do e-Vidence são investidores pessoas físicas e jurídicas, opera
 Este trabalho se constitui no documento de definição do sistema, sendo composto pelo documento de requisitos resultante da elicitação dos requisitos do usuário, que é apresentado na seção 2 e pela análise destes requisitos por meio do modelo de casos de uso apresentado na seção 3.  Ainda assim, este é um documento que evolui com o sistema e, em edições posteriores, haverá novas seções.
 
 
-# 2. Documento de requisitos
+# 2. Documento de requisitos de usuário
 Esta seção apresenta o resultado do levantamento (elicitação) dos requisitos do usuário.  No caso, o usuário padrão da primeira iteração de desenvolvimento é o investidor (pessoa física ou jurídica), o que daria ensejo para que os requisitos fossem levantados por meio de pesquisa específica com investidores no Brasil e no resto do mundo.  Ocorre que tal procedimento é por demais demorado e custoso e, tendo em vista que o e-Vidence é desenvolvido por uma equipe de especialistas no domínio do problema (isto é, economistas e estatísticos especializados em economia e finanças) que também são investidores pessoa física, seguindo do Bezerra (2014, p.47), a elicitação de requisitos se dará por meio da leitura de lvros, introspecção sobre o ambiente do investidor e dos especialistas do domínio e, em acordo com Sommervile (2011, p. 75), por etnografia.
 
 Nesta primeira iteração, a lista de requisitos levantados é apresentada nas subseções seguintes:
@@ -90,14 +90,11 @@ Um caso de uso é entendido como uma descrição de uma ação passível de ser 
 
 Os atores do sistema serão, portanto:
 
-* o investidor;
-* o pipeline de dados e-Vidence Base, e
+* o investidor, e
 * o sistema Nelógica.
 
 
 ## 3.1. Caso de uso "Consultar Retorno Esperado de Ação"
-
-### 3.1.1 Descrição 
 
 **Identificação:** consultar retorno esperado de ação.
 
@@ -123,15 +120,12 @@ Os atores do sistema serão, portanto:
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-### 2.1.2 Diagrama do caso de uso "Consultar Retorno Esperado de Ação"
-
-![DiagramaCasoUsoConsultarRetornoEsperadoAcao](https://lh3.googleusercontent.com/VY84vSbnyCi-DBciFvs15wxzCOqx4TQXLoWrsBg8yVEndbkAa2qY4zmB-n44PJPMYhzl-Z9mNZWTNYzuOiTHb6s)
 
 
 
 ## 3.2 Caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
 
-### 3.2.1 Descrição
+
 
 **Identificação:** consultar o parâmetro beta de Sharpe (1964).
 
@@ -157,10 +151,11 @@ Os atores do sistema serão, portanto:
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
 
-### 3.2.2 Diagrama do caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
+### 3.3 Diagrama de casos de uso
 
-![DiagramaCasoUsoConsultarBetaSharpeAcao](https://lh3.googleusercontent.com/5Z-mosCmT_xQG1MsTHX9AhLfmLq2O-O-FVEolo61KlP5puHcs3RxqvFKa_A3iLVjquJLCDvML4fya1jAbp5f89y33MlWizt_upuvwSDYbj_3vU2UcQ=w1280)
+A seguir apresentamos o diagrama dos casos de uso apresentados
 
+[Diagrama de casos de uso v. 0.0.1](https://photos.app.goo.gl/gV4eCVsoGGtbAZsg7)
 
 
 # Referências
