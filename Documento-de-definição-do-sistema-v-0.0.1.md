@@ -14,38 +14,84 @@ Nesta primeira iteração, a lista de requisitos levantados é apresentada nas s
 
 ## 2.1 Requisitos funcionais
 
-1. cálculo de retornos de ações da B3 para dados nas seguintes frequências:
+1. cálculo de retornos por período e acumulados das ações da B3 para dados nas seguintes frequências:
   * tick-by-tick;
 
-  * a cada hora, e
+  * a cada hora
 
-  * a cada dia.
+  * a cada período de operação;
 
-2. cálculo do coeficiente beta de Sharpe (1964) para as ações negociadas na B3 para dados nas seguintes frequências:
+  * a cada dia;
 
-* tick-by-tick;
+  * a cada semana;
 
-  * minuto a minuto;
+  * a cada mês;
 
-  * a cada hora, e
+  * a cada trimestre, e
 
-  * a cada dia.
+  * a cada ano.
+
+2. estimativa do coeficiente beta de Sharpe (1964) para as ações negociadas na B3 para dados nas seguintes frequências:
+
+  * tick-by-tick;
+
+  * a cada hora
+
+  * a cada período de operação;
+
+  * a cada dia;
+
+  * a cada semana;
+
+  * a cada mês;
+
+  * a cada trimestre, e
+
+  * a cada ano.
+
+
+3. estimativa do retorno esperado para as ações negociadas na B3 para as seguintes frequências:
+
+  * tick-by-tick;
+
+  * a cada hora
+
+  * a cada período de operação;
+
+  * a cada dia;
+
+  * a cada semana;
+
+  * a cada mês;
+
+  * a cada trimestre, e
+
+  * a cada ano.
 
 ## 2.2 Requisitos não funcionais
 
-1. O tempo de resposta deve ser de, no máximo, 2 segundos;
+1. O tempo de resposta do sistema deve ser de, no máximo, 2 segundos;
 
-2. O usuário deve clicar, no máximo, em dois links para chegar na página de retornos e na página dos betas.
+2. O usuário deve clicar em, no máximo, dois links para chegar à página de retornos e à página dos betas.
 
+3. O sistema deve conseguir se lhe dar com backpressure de dados de entrada sem apresentar mais de 1 falha por período de alta negociação na bolsa.
+
+4. O sistema deve ser portável entre Linux e Windows.
+
+
+## 2.3 Requisitos normativos
+
+O sistema não deve conceder acesso direto aos sistemas de entrada de dados, mas apenas aos resultados das implementações.
 
 
 # 3. Modelo de casos de uso do investidor
 
+Um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).   O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas. Em particular, , nesta primeira iteração de desenvolvimento do sistema, será construído a seguir apenas o modelo de casos de uso de investidores.
 
-o modelo de casos de uso de investidores pessoas física, onde um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).  O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas.  Esta é a tarefa realizada a seguir.  Inicialmente, porém, note que, como dissemos anteriormente, nesta primeira iteração de desenvolvimento do sistema, o e-Vidence será focado em atender às necessidades de um investidor.  Os atores do sistema serão, portanto:
+Os atores do sistema serão, portanto:
 
 * o investidor;
-* o sistema e-Vidence Base, e
+* o pipeline de dados e-Vidence Base, e
 * o sistema Nelógica.
 
 
