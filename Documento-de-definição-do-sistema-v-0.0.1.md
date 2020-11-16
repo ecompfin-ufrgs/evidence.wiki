@@ -156,7 +156,7 @@ Os atores do sistema serão, portanto:
 A seguir apresentamos o diagrama dos casos de uso apresentados
 
 
-![Diagrama de casos de uso v. 0.0.1](https://photos.app.goo.gl/gV4eCVsoGGtbAZsg7 )
+![Diagrama de casos de uso v. 0.0.1](https://lh3.googleusercontent.com/Qk9Dc0JJ1RfYxOtjbQnCArBFmAaBsF6hC9hGjSCY6D17zZwEZ-P5ZTZE_2amNTACNmywicrBWC3pPk-m9I3QFP_JLcwbrOEqb4_hjNpyCfqOGyVDodk=w1280)
 
 
 # Referências
