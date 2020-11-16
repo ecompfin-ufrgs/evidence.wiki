@@ -10,4 +10,4 @@
 
 ## 3.1 Diagrama de sequência
 
-## Diagrama de atividades![DiagramaCasosUsoV001](https://photos.app.goo.gl/LdMGnjDdXGyLr2Uf9)
+## Diagrama de atividades
