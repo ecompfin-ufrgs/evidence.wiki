@@ -17,56 +17,19 @@ Nesta primeira iteração, a lista de requisitos levantados é apresentada nas s
 1. cálculo de retornos por período e acumulados das ações da B3 para dados nas seguintes frequências:
   * tick-by-tick;
 
-  * a cada hora
-
-  * a cada período de operação;
-
-  * a cada dia;
-
-  * a cada semana;
-
-  * a cada mês;
-
   * a cada trimestre, e
-
-  * a cada ano.
 
 2. estimativa do coeficiente beta de Sharpe (1964) para as ações negociadas na B3 para dados nas seguintes frequências:
 
   * tick-by-tick;
 
-  * a cada hora
-
-  * a cada período de operação;
-
-  * a cada dia;
-
-  * a cada semana;
-
-  * a cada mês;
-
   * a cada trimestre, e
-
-  * a cada ano.
-
 
 3. estimativa do retorno esperado para as ações negociadas na B3 para as seguintes frequências:
 
-  * tick-by-tick;
-
-  * a cada hora
-
-  * a cada período de operação;
-
-  * a cada dia;
-
-  * a cada semana;
-
-  * a cada mês;
+   * tick-by-tick;
 
   * a cada trimestre, e
-
-  * a cada ano.
 
 ## 2.2 Requisitos não funcionais
 
