@@ -10,6 +10,9 @@ Os processos de negócio do e-Vidence bem como suas regras são documentados a s
 ## Caso de uso "Consultar Retorno Esperado de Ação"
 
 ### Modelo de processo de negócio
+O processo de negócio referente ao caso de uso em questão pode ser descrito pelo diagrama de processo mostrado a seguir:
+
+
 
 ### Regra de negócio
 
