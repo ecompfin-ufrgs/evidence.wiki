@@ -31,4 +31,4 @@ BEZERRA, E. (2015). Pincípios de Análise e Projeto de sistema com UML, 3a. ed.
 
 ERIKSSON, h. e; PENKER, M  (2000). Business modeling with UML: business patterns at work. New York: John Wiley & Sons.
 
-GOTTESDIENER, E. (2001). "Rules rule: business rules as requirementes. In Beyond chaos, Larry L Constantine (eds.) ACM. New York.  Disponível em [link](http://dx.doi.org/10.1145/379931.379419)
+GOTTESDIENER, E. (2001). "Rules rule: business rules as requirementes. In Beyond chaos, Larry L Constantine (eds.) ACM. New York.  Disponível em [link](https://doi.org/10.1145/379391.379419)
