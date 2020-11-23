@@ -49,13 +49,9 @@ O sistema não deve conceder acesso direto aos sistemas de entrada de dados, mas
 
 # 3. Modelo de casos de uso do investidor
 
-Um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).   O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas. Em particular, , nesta primeira iteração de desenvolvimento do sistema, será construído a seguir apenas o modelo de casos de uso de investidores.
+Um caso de uso é entendido como uma descrição de uma ação passível de ser realizada pelo sistema que atenda a uma necessidade de um usuário (ator).   O modelo de casos de uso descreve as funcionalidades do sistema e a interação deste com outros sistemas. Em particular, nesta primeira iteração de desenvolvimento do sistema, será construído a seguir apenas os modelos de casos de uso de investidores.
 
-Os atores do sistema serão, portanto:
-
-* o investidor, e
-* o sistema Nelógica.
-
+O ator do sistema é o investidor.
 
 ## 3.1. Caso de uso "Consultar Retorno Esperado de Ação"
 
@@ -113,6 +109,45 @@ Os atores do sistema serão, portanto:
 **Fluxo alternativo:**
 
 1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
+
+
+# 4. Modelo de caso de uso da fonte de dados
+
+O caso de uso da fonte de dados consiste em alimentar o sistema com dados (informação) que representam as medidas dos eventos ocorridos no mercado da bolsa B3. Em particular, nesta primeira iteração de desenvolvimento do sistema em que a fonte de dados se restringe ao sistema Nelógica, será representado a seguir apenas o envio de preços de ações.
+
+O ator do sistema é o sistema Nelógica.
+
+
+## Caso de uso "Enviar dados"
+
+**Identificação:** Enviar dados
+
+**Escopo:** 
+
+**Descrição do propósito:** 
+
+**Ator primário:** fonte de dados.
+
+**Interessados:** fonte de dados e investidor.
+
+**Pré-condições:** a conexão com a Internet deverá estar operacional
+
+**Pós-condições:** o valor do preço de uma ação negociada na B3 é inserido no e-Vidence.
+
+**Fluxo normal:**
+
+1. A fonte de dados alimenta o e-Vidence com o preço das ações negociadas na B3 tão logo  A partir da página principal do e-Vidence, o usuário clica no link "investidor" e é direcionado para a página investidor.
+2. Na página investidor, o usuário deverá clica no link para página "ação".
+3. Na página ação, o investidor poderá escolher a ação que deseja acompanhar o retorno esperado.
+
+**Fluxo alternativo:**
+
+1. Caso o visitante não clique em nenhum link após 40 segundos, uma mensagem de alerta é exibida na tela sugerindo que ele escolha o seu perfil.
+
+
+
+
+
 
 
 ## 3.3. Caso de uso "Enviar dados"
