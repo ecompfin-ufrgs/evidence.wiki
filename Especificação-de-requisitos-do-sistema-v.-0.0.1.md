@@ -7,15 +7,26 @@ A fim de que o investidor possa realizar seus casos de uso é preciso a execuç�
 
 Os processos de negócio do e-Vidence bem como suas regras são documentados a seguir por meio de uma descrição em tabela bem como por meio do diagrama de atividades empregado nas extensões de Eriksson e Penker (2000) à  linguagem de modelagem unificada (UML).
 
-## Caso de uso "Consultar Retorno Esperado de Ação"
+## Processo de negócio referente ao caso de uso "Consultar Retorno Esperado de Ação"
 
-### Modelo de processo de negócio
-O processo de negócio referente ao caso de uso em questão pode ser descrito pelo diagrama de processo mostrado a seguir:
+### Modelo de processo 
+O processo de negócio referente ao caso de uso em questão é composto pelas seguintes atividades:
+
+1. Fonte de dados insere um novo dado de preço de ação no e-Vidence;
+
+2. O preço é simultaneamente guardado em uma base de dados e enviado para cálculo do retorno;
+
+3. O retorno calculado é guardado na base de dados e simultaneamente enviado para dispositivos ligados a internet.
+
+O diagrama de processo mostrado a seguir representa o descrito acima:
+
+![Processo de Negócio Consultar Retorno](https://lh6.googleusercontent.com/zf4xjjx8L74Z_Elx3XR_A93y38zGloq0J2y2487WI7bUJ-zr1n7uN6BCB6heVtohxaOLXy2O5F_ZxQclStt8t5I)
 
 
+### Regras de negócio
+O processo de negócio acima é realizado segundo as regras de negócio abaixo mencionadas:
 
-### Regra de negócio
-
+1. 
 ## Caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
 
 ### Modelo de processo de negócio
