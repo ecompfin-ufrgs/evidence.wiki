@@ -26,7 +26,19 @@ O diagrama de processo mostrado a seguir representa o descrito acima:
 ### Regras de negócio
 O processo de negócio acima é realizado segundo as regras de negócio abaixo mencionadas:
 
-1. 
+1. O processo de inserção de dados pela fonte não se regula por nenhuma restrição específica.
+
+2. O banco de dados de preços de ação está sempre disponível para recebimento de dados.
+
+3. O retorno é calculado tick-by-tick, segundo a fórmula logarítimica.
+
+O diagrama de atividades referente ao cálculo do retorno é mostrado a seguir:
+
+![Diagrama de atividades cálculo do retorno](https://lh3.googleusercontent.com/EL3sy6qAVr6O4Kid6eaoEm4CW6Gm8CpgGtr8QBvumFfKFXsbgmSjwxK_Ysbu9hDsoD5J3dAhLUSI2Mk-MUVbgTU)
+
+
+
+
 ## Caso de uso "Consultar parâmetro Beta de Sharpe (1964)"
 
 ### Modelo de processo de negócio
