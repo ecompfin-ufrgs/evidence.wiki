@@ -1,5 +1,8 @@
 # 1. Introdução
 
+Este documento apresenta a especificação dos requisitos do sistema por meio do modelo de processo de negócio e das regras de negócio a ele associadas.  O modelo de processo de negócio apresenta em grandes linhas a dinâmica de atuação do sistema, representado graficamente pelo diagrama de processo com a regra de negócio de cada atividade detalhada com o auxílio do diagrama de atividades.
+
+A próxima seção apresenta o modelo de processo de negócio e a seção 3 tece considerações finais.
 
 # 2. O modelo de processo de negócios
 
@@ -63,7 +66,7 @@ O processo de negócio acima é realizado segundo as regras de negócio abaixo m
 
 O diagrama de atividades referente ao cálculo do beta é mostrado a seguir:
 
-![Diagrama de atividades cálculo do beta](https://lh4.googleusercontent.com/kNZdwww8e3ENMPySY9kxD8k7UqhmIEesiuTfJgQU40f9Tklh7BzuRyL211J6SaPovL2BcwGorWh2Tql-gSBZW8g)
+![Diagrama de atividades cálculo do beta](https://lh4.googleusercontent.com/sCZhIqfnjVSvvfulSKQW8rsbxn_RaVSBeEUqtwPscBS1cyYTuEV_joi59_WpDUrMYBMcRkJWIFWP0yARnTB9FYivGHvbhrpyDbZKrnsGo0cBQOvojAM=w1280)
 
 
 
@@ -73,7 +76,9 @@ O diagrama de atividades referente ao cálculo do beta é mostrado a seguir:
 Abaixo apresentamos o diagrama de processo de negócio com ambos os processos mencionados.
 
 
-![Diagrama de processo de negócio e-Vidence](https://lh3.googleusercontent.com/s8s6bNETQQ7N9jMvaMAGuBSae6Y0ht41H8N4Kg1cjiLRUYD5gTsOwcBo5BXKPfLJXRPK0IepQ3hRdt0h43Ua08s)
+![Diagrama de processo de negócio eVidence](https://lh3.googleusercontent.com/IUxAtfBMDfGfNUy5ChMGKxMgz3kYkXGHiuAR5bI1-u_pZqhkXmnKOSfXXhzWLz8JtKPBVkSYcIIB3UeTjmuI3biuqmsgca7RKjaN3iLfpqY1eQGBC58=w1280)
+
+
 # 3. Considerações finais
 
 Este documento especificou os requisitos do sistema e-Vidence, apresentando os dois processos de negócios e suas respectivas regras na versão 0.0.1 do sistema.  Não obstante, a generalização para mais processos de negócio é direta.
