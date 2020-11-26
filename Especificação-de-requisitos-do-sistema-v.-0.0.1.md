@@ -20,7 +20,7 @@ O processo de negócio referente ao caso de uso em questão é composto pelas se
 
 O diagrama de processo mostrado a seguir representa o descrito acima:
 
-![Processo de Negócio Consultar Retorno](https://lh5.googleusercontent.com/wC_dYdoZH2JMHdck9mx79p2BItHc6SUDRDzYwIAywwARzsrBG4nFCTrk40n8eAR0BY1N2ytMDgDgJgrkki1JTmw)
+![Processo de Negócio Consultar Retorno](https://lh4.googleusercontent.com/leySNrXTqnmjYQc4zRIl930ipxREsn-JZgYi0b9cDbV5tmKrvaVyt6u9VzGkdeTqBCztMi4q3Upsu7VCLtUDnMA)
 
 
 ### Regras de negócio
@@ -34,7 +34,7 @@ O processo de negócio acima é realizado segundo as regras de negócio abaixo m
 
 O diagrama de atividades referente ao cálculo do retorno é mostrado a seguir:
 
-![Diagrama de atividades cálculo do retorno](https://lh3.googleusercontent.com/EL3sy6qAVr6O4Kid6eaoEm4CW6Gm8CpgGtr8QBvumFfKFXsbgmSjwxK_Ysbu9hDsoD5J3dAhLUSI2Mk-MUVbgTU)
+![Diagrama de atividades cálculo do retorno](https://lh5.googleusercontent.com/wC_dYdoZH2JMHdck9mx79p2BItHc6SUDRDzYwIAywwARzsrBG4nFCTrk40n8eAR0BY1N2ytMDgDgJgrkki1JTmw)
 
 
 
