@@ -20,7 +20,7 @@ O processo de negócio referente ao caso de uso em questão é composto pelas se
 
 O diagrama de processo mostrado a seguir representa o descrito acima:
 
-![Processo de Negócio Consultar Retorno](https://lh6.googleusercontent.com/zf4xjjx8L74Z_Elx3XR_A93y38zGloq0J2y2487WI7bUJ-zr1n7uN6BCB6heVtohxaOLXy2O5F_ZxQclStt8t5I)
+![Processo de Negócio Consultar Retorno](https://lh5.googleusercontent.com/wC_dYdoZH2JMHdck9mx79p2BItHc6SUDRDzYwIAywwARzsrBG4nFCTrk40n8eAR0BY1N2ytMDgDgJgrkki1JTmw)
 
 
 ### Regras de negócio
