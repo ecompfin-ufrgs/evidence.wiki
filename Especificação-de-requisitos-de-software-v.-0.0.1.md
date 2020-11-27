@@ -10,4 +10,4 @@
 
 ## 3.1 Diagrama de sequência
 
-## Diagrama de atividades
+## 3.2 Diagrama de atividades
