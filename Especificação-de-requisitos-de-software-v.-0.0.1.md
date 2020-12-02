@@ -1,9 +1,9 @@
 # 1. Introdução
 
 
-# 2. Visão estrutural estática: modelo de classes de análise
+# 2. Modelo de domínio
 
-
+## 2.2. Diagrama de classes
 
 # 3. Visão estrutural dinâmica
 
