@@ -10,7 +10,7 @@ Estas classes de objetos estão representadas a seguir no diagrama de classes de
 
 ## 2.2. Diagrama de classes
 
-![Diagrama de classe de domínio v.0.0.1](https://photos.app.goo.gl/h2AEkQpFyFscgbNUA)
+![Diagrama de classe de domínio v.0.0.1](https://github.com/ecompfin-ufrgs/evidence/blob/main/DiagramaClasseAnalise001.png)
 
 
 
