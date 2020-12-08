@@ -35,7 +35,7 @@ O processo de negócio acima é realizado segundo as regras de negócio abaixo m
 
 O diagrama de atividades referente ao cálculo do retorno é mostrado a seguir:
 
-[Diagrama de atividades cálculo do retorno](https://lh5.googleusercontent.com/wC_dYdoZH2JMHdck9mx79p2BItHc6SUDRDzYwIAywwARzsrBG4nFCTrk40n8eAR0BY1N2ytMDgDgJgrkki1JTmw)
+[Diagrama de atividades cálculo do retorno](https://github.com/ecompfin-ufrgs/evidence/blob/main/DiagramaAtividadeCalculoRetorno.png)
 
 
 
