@@ -66,7 +66,7 @@ O processo de negócio acima é realizado segundo as regras de negócio abaixo m
 
 O diagrama de atividades referente ao cálculo do beta é mostrado a seguir:
 
-![Diagrama de atividades cálculo do beta]https://github.com/ecompfin-ufrgs/evidence/blob/main/DiagramaAtividadeCalculoBeta.png)
+![Diagrama de atividades cálculo do beta](https://github.com/ecompfin-ufrgs/evidence/blob/main/DiagramaAtividadeCalculoBeta.png)
 
 
 
@@ -76,7 +76,7 @@ O diagrama de atividades referente ao cálculo do beta é mostrado a seguir:
 Abaixo apresentamos o diagrama de processo de negócio com ambos os processos mencionados.
 
 
-[Diagrama de processo de negócio eVidence](https://github.com/ecompfin-ufrgs/evidence/blob/main/ModeloProcessoNegocio.png)
+![Diagrama de processo de negócio eVidence](https://github.com/ecompfin-ufrgs/evidence/blob/main/ModeloProcessoNegocio.png)
 
 
 # 3. Considerações finais
