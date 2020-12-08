@@ -1,4 +1,4 @@
-# Welcome to the evidence wiki!
+# Benvindo à documentação do projeto e-Vidence!
 
 O desenvolvimento de software profissional se dá atualmente segundo parâmetros clássicos de engenharia, ensejando o surgimento de uma nova modalidade desta a qual se denomina engenharia de software.  Embora se constitua uma nova modalidade, como dito, ela se utiliza dos padrões clássicos de engenharia, quais sejam, processos, métodos e ferramentas organizados de forma a elaborar produtos com qualidade, custo e dentro de prazos especificados.
 
